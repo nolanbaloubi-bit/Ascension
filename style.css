@@ -2068,3 +2068,255 @@ header {
     font-size: 11px;
     font-weight: 700;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================
+   THÈME SPÉCIAL NOËL (ROUGE & BLANC PÈRE NOËL)
+   ========================================== */
+
+body {
+    background: linear-gradient(180deg, #fff5f5 0%, #ffe3e3 100%) !important;
+    color: #1f2937;
+    overflow-x: hidden;
+}
+
+/* Header Rouge Père Noël avec bordure neige */
+header.christmas-header {
+    background: linear-gradient(135deg, #b91c1c 0%, #dc2626 50%, #991b1b 100%) !important;
+    border-bottom: 6px solid #ffffff;
+    box-shadow: 0 6px 20px rgba(185, 28, 28, 0.3);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 15px;
+    border-radius: 0 0 24px 24px;
+}
+
+.header-content {
+    text-align: center;
+    flex: 1;
+}
+
+.header-decor-left,
+.header-decor-right {
+    font-size: 32px;
+    filter: drop-shadow(0 4px 6px rgba(0,0,0,0.2));
+}
+
+.ascension-title {
+    color: #ffffff !important;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    white-space: nowrap;
+}
+
+.ascension-title span {
+    color: #fef08a !important; /* Étoiles dorées de Noël */
+    font-size: 28px;
+    margin: 0 8px;
+}
+
+.league-title {
+    color: #fee2e2 !important;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* Boutons Duel & Règlement Rouge & Blanc avec effet neige */
+.action-buttons-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin: 20px auto;
+}
+
+.duel-event-btn,
+.rules-button {
+    background: #ffffff !important;
+    color: #b91c1c !important;
+    border: 2px solid #dc2626 !important;
+    border-top: 5px solid #e0f2fe !important; /* Rebord enneigé */
+    box-shadow: 0 4px 12px rgba(220, 38, 38, 0.15) !important;
+    font-weight: 800 !important;
+    position: relative;
+    transition: transform 0.2s ease;
+}
+
+.duel-event-btn:hover,
+.rules-button:hover {
+    background: #dc2626 !important;
+    color: #ffffff !important;
+    transform: translateY(-2px);
+}
+
+/* Encadré Classement + Chapeau de Père Noël */
+.ranking.christmas-ranking {
+    background: #ffffff !important;
+    border: 3px solid #dc2626 !important;
+    border-top: 8px solid #f8fafc !important;
+    border-radius: 20px !important;
+    box-shadow: 0 10px 30px rgba(185, 28, 28, 0.15) !important;
+    position: relative;
+    margin-top: 30px !important;
+    padding-top: 25px !important;
+}
+
+/* Le chapeau de Père Noël posé sur le coin supérieur gauche */
+.santa-hat-corner {
+    position: absolute;
+    top: -34px;
+    left: -18px;
+    font-size: 54px;
+    transform: rotate(-22deg);
+    filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.25));
+    z-index: 10;
+    pointer-events: none;
+}
+
+.ranking h2 {
+    color: #b91c1c !important;
+    text-align: center;
+    font-weight: 900;
+    border-bottom: 2px dashed #fca5a5;
+    padding-bottom: 12px;
+    margin-bottom: 16px;
+}
+
+/* Cartes des membres dans le classement */
+#ranking-list > div {
+    background: #fffafa !important;
+    border: 1px solid #fecaca !important;
+    border-radius: 14px !important;
+    margin-bottom: 10px !important;
+    box-shadow: 0 2px 6px rgba(220, 38, 38, 0.05) !important;
+}
+
+/* Modals adaptées au thème Rouge & Blanc */
+.duel-modal-match {
+    border-left: 4px solid #dc2626 !important;
+}
+
+.duel-modal-match strong {
+    background: #fee2e2 !important;
+    color: #b91c1c !important;
+}
+
+/* ==========================================
+   ANIMATION DES FLOCONS DEVANT L'ÉCRAN
+   ========================================== */
+
+#snow-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    pointer-events: none; /* Permet de cliquer à travers les flocons */
+    z-index: 9999; /* Passe devant tout l'écran */
+    overflow: hidden;
+}
+
+.snowflake {
+    position: absolute;
+    top: -30px;
+    color: #ffffff;
+    text-shadow: 0 0 5px rgba(220, 38, 38, 0.4), 0 0 2px #94a3b8;
+    user-select: none;
+    animation: fall linear forwards;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(0) rotate(0deg);
+    }
+    100% {
+        transform: translateY(105vh) rotate(360deg);
+    }
+}
