@@ -14,6 +14,9 @@
 
 <body>
 
+    <div id="snow-container" aria-hidden="true"></div>
+
+
     <header>
         <h1>ASCENSION</h1>
         <p>Règlement du groupe</p>
@@ -667,6 +670,59 @@
         </section>
 
     </main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+    <script>
+    function createSnowflake() {
+        const container = document.getElementById('snow-container');
+        if (!container) return;
+
+        const snowflake = document.createElement('div');
+        snowflake.classList.add('snowflake');
+        snowflake.innerHTML = ['❄', '❅', '❆', '•'][Math.floor(Math.random() * 4)];
+        
+        snowflake.style.left = Math.random() * 100 + 'vw';
+        snowflake.style.animationDuration = (Math.random() * 4 + 4) + 's';
+        snowflake.style.opacity = Math.random() * 0.7 + 0.3;
+        snowflake.style.fontSize = (Math.random() * 14 + 10) + 'px';
+
+        container.appendChild(snowflake);
+
+        setTimeout(() => {
+            snowflake.remove();
+        }, 8000);
+    }
+
+    setInterval(createSnowflake, 180);
+</script>
+
 
 </body>
 
